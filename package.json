@@ -1,0 +1,51 @@
+{
+  "name": "newage-automation",
+  "version": "1.0.0",
+  "description": "An advanced Cypress framework setup.",
+  "main": "webpack.config.js",
+  "scripts": {
+    "test:run": "cypress run --browser chrome",
+    "cypress:open": "cypress open --browser chrome",
+    "report:mochawesome": "npx mochawesome-merge cypress/reports/mochawesome/*.json > mochawesome.json && npx marge mochawesome.json --reportDir cypress/reports/mochawesome-final --reportTitle=\"Mochawesome Report\"",
+    "report:allure": "allure generate allure-results --clean -o allure-report",
+    "report:open-allure": "allure open allure-report",
+    "test:report": "npm run test:run && npm run report:mochawesome && npm run report:allure"
+  },
+  "keywords": [
+    "cypress",
+    "testing",
+    "automation",
+    "framework",
+    "POM",
+    "SOM"
+  ],
+  "author": "Jayasankar",
+  "license": "MIT",
+  "devDependencies": {
+    "@cypress/webpack-preprocessor": "^6.0.2",
+    "@shelex/cypress-allure-plugin": "^2.41.2",
+    "@types/cypress": "^1.1.6",
+    "@types/node": "^22.17.0",
+    "allure-commandline": "^2.34.1",
+    "allure-mocha": "^3.0.1",
+    "cypress": "^13.17.0",
+    "cypress-multi-reporters": "^2.0.5",
+    "cypress-real-events": "^1.14.0",
+    "mocha": "^10.7.3",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^4.4.1",
+    "mochawesome-report-generator": "^6.2.0",
+    "ts-loader": "^9.5.1",
+    "typescript": "^5.9.2",
+    "webpack": "^5.93.0",
+    "webpack-cli": "^5.1.4"
+  },
+  "dependencies": {
+    "cypress-file-upload": "^5.0.8",
+    "cypress-high-resolution": "^1.0.0",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "cypress-xpath": "^2.0.1",
+    "moment": "^2.30.1",
+    "package": "^1.0.1"
+  }
+}

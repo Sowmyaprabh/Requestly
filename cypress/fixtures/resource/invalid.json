@@ -1,0 +1,31 @@
+{
+    "name": [
+        {
+            "errorMessage": "Name is required"
+        },
+        {
+            "invalidValue": "kdshvkshf",
+            "errorMessage": "Enter value from the suggested options."
+        }
+    ],
+    "numberOfPieces": [
+        {
+            "errorMessage": "Number of Pieces is required"
+        }
+    ],
+    "length": [
+        {
+            "errorMessage": "Length (Cm) is required"
+        }
+    ],
+    "width": [
+        {
+            "errorMessage": "Width (Cm) is required"
+        }
+    ],
+    "height": [
+        {
+            "errorMessage": "Height (Cm) is required"
+        }
+    ]
+}

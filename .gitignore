@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+ 
+# Cypress output
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+ 
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+ 
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+ 
+# OS files
+.DS_Store
+Thumbs.db
+ 
+# IDE/project files
+.vscode/
+.idea/
+*.iml
+ 
+# Coverage / Reports
+coverage/
+cypress-coverage/
+reports/
+mochawesome-report/
+allure-results/
+allure-report/
+ 
+# Build outputs (if applicable, like Next.js/React)
+dist/
+build/

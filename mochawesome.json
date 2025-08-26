@@ -1,0 +1,840 @@
+{
+  "stats": {
+    "suites": 12,
+    "tests": 16,
+    "passes": 11,
+    "pending": 0,
+    "failures": 5,
+    "testsRegistered": 16,
+    "passPercent": 68.75,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false,
+    "start": "2025-07-12T04:52:01.888Z",
+    "end": "2025-07-14T08:36:36.689Z",
+    "duration": 186274801
+  },
+  "results": [
+    {
+      "uuid": "eb092df0-a348-4809-ab49-f4a9e80bd79e",
+      "title": "",
+      "fullFile": "cypress\\e2e\\authentication\\authentication.cy.ts",
+      "file": "cypress\\e2e\\authentication\\authentication.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "b1975653-75d4-4c22-b591-9682dd7e3d35",
+          "title": "Login Tests",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should login successfully with valid credentials",
+              "fullTitle": "Login Tests should login successfully with valid credentials",
+              "timedOut": null,
+              "duration": 7143,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visitPage();\ncy.login(credentials);",
+              "err": {},
+              "uuid": "80257cce-70a4-4e22-afdc-70875fd00e41",
+              "parentUUID": "b1975653-75d4-4c22-b591-9682dd7e3d35",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "80257cce-70a4-4e22-afdc-70875fd00e41"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 7143,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "59730742-b174-473b-980c-9d531fe1387e",
+      "title": "",
+      "fullFile": "cypress\\e2e\\configurations\\salesEnquiryConfig.cy.ts",
+      "file": "cypress\\e2e\\configurations\\salesEnquiryConfig.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "b45caa4a-2684-43db-a23e-29da1e7a3263",
+          "title": "Sales Enquiry Configuration",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should create a new sales enquiry",
+              "fullTitle": "Sales Enquiry Configuration should create a new sales enquiry",
+              "timedOut": null,
+              "duration": 12570,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\ncommonFlow.searchAndPickOption({ searchValue: \"Config\", value: \"Configuration\" });\nsalesEnquiryFlow.getSalesEnquiryConfigs({ module: \"Sales\", category: \"Enquiry\" });",
+              "err": {},
+              "uuid": "6977fb91-e0b8-46ba-b96d-c2d50cf83c67",
+              "parentUUID": "b45caa4a-2684-43db-a23e-29da1e7a3263",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "6977fb91-e0b8-46ba-b96d-c2d50cf83c67"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 12570,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "a69c442e-a9ba-4b80-8c21-ae2bddea4c52",
+      "title": "",
+      "fullFile": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "file": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "5b5cee4a-13b0-4624-b2de-161808938f7b",
+          "title": "Sales Enquiry",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should create a new sales enquiry",
+              "fullTitle": "Sales Enquiry should create a new sales enquiry",
+              "timedOut": null,
+              "duration": 27241,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\nlet sampleData = {\n    header: 'Enquiry List',\n    backToEnquiryListHeader: 'Back To Enquiry List',\n    createEnquiryButton: 'Create Enquiry',\n    customerName: '10001 TRADING E8 AL MAHA WARE HOUSE -',\n    origin: 'DXB',\n    destination: 'CHENNAI',\n    tosId: \"CARRIAGE PAID\",\n    commodityDescription: 'Testing',\n    noOfPiece: '20',\n    length: '10',\n    width: '10',\n    height: '10',\n    grossWeightPerPiece: '10',\n    move: 'air',\n    from: 'AACHEN',\n    to: 'AABENRAA',\n    carrierVessel: 'ABRAO COCHIN',\n    flightNumber: 'ABRAO001',\n    status: 'Planned',\n    addRouteButton: 'Add Routing',\n    addRoutesButton: 'Add Routings',\n    valueAddedAccordion: \"Value Added Services\",\n    createQuote: 'Create Quote',\n};\nsalesEnquiryFlow.createSalesEnquiry(sampleData);",
+              "err": {},
+              "uuid": "72ac8890-4bcf-49d0-8aec-308ddd0e87a8",
+              "parentUUID": "5b5cee4a-13b0-4624-b2de-161808938f7b",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "72ac8890-4bcf-49d0-8aec-308ddd0e87a8"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 27241,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "d1109c78-91f3-46aa-8c03-bde3801969e9",
+      "title": "",
+      "fullFile": "cypress\\e2e\\authentication\\authentication.cy.ts",
+      "file": "cypress\\e2e\\authentication\\authentication.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "e2f20223-db8f-4e7a-b940-06212c729a32",
+          "title": "Authentication Flow",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should login successfully with valid credentials",
+              "fullTitle": "Authentication Flow should login successfully with valid credentials",
+              "timedOut": null,
+              "duration": 8415,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visitPage();\ncy.login(credentials);",
+              "err": {},
+              "uuid": "080160fe-c29b-41a9-8ba1-63cf657780e3",
+              "parentUUID": "e2f20223-db8f-4e7a-b940-06212c729a32",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "080160fe-c29b-41a9-8ba1-63cf657780e3"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 8415,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "d8c5fa73-a3a6-45ef-bbaf-e80e154d50db",
+      "title": "",
+      "fullFile": "cypress\\e2e\\configurations\\autoApproveConfig.cy.ts",
+      "file": "cypress\\e2e\\configurations\\autoApproveConfig.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "24f699a5-8e5b-4a52-8970-5ad0238c7842",
+          "title": "Get all Auto Approve field configurations from the API.",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should get the all sales enquiry fields config from the API",
+              "fullTitle": "Get all Auto Approve field configurations from the API. should get the all sales enquiry fields config from the API",
+              "timedOut": null,
+              "duration": 17067,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\ncommonFlow.searchAndPickOption({ searchValue: \"Config\", value: \"Configuration\" });\nautoApproveFlow.getAutoApproveConfigs({ config: \"Auto Approval Of Quotation\", branchName: \"JEBEL ALI\" });\ncy.logOut();",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `mat-form-field`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `mat-form-field`, but never found it.\n    at AutoApproveFlow.getAutoApproveConfigs (webpack://newage-automation/./cypress/flows/configurations/autoApproveFlow.ts:10:0)\n    at Context.eval (webpack://newage-automation/./cypress/e2e/configurations/autoApproveConfig.cy.ts:25:0)",
+                "diff": null
+              },
+              "uuid": "78c63960-2bc2-4cd3-b2a9-b6384adfc52e",
+              "parentUUID": "24f699a5-8e5b-4a52-8970-5ad0238c7842",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "78c63960-2bc2-4cd3-b2a9-b6384adfc52e"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 17067,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "1f47b051-0a14-4f47-8fa8-a232530bb5f2",
+      "title": "",
+      "fullFile": "cypress\\e2e\\configurations\\salesEnquiryConfig.cy.ts",
+      "file": "cypress\\e2e\\configurations\\salesEnquiryConfig.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "3ccc6c1c-10b4-4ab4-a349-66e0d9aa8e82",
+          "title": "Get all Sales Enquiry field configurations from the API.",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should get the all sales enquiry fields config from the API",
+              "fullTitle": "Get all Sales Enquiry field configurations from the API. should get the all sales enquiry fields config from the API",
+              "timedOut": null,
+              "duration": 17469,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\ncommonFlow.searchAndPickOption({ searchValue: \"Config\", value: \"Configuration\" });\nsalesEnquiryFlow.getSalesEnquiryConfigs({ module: \"Sales\", category: \"Enquiry\" });",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `mat-form-field`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `mat-form-field`, but never found it.\n    at SalesEnquiryFlow.getSalesEnquiryConfigs (webpack://newage-automation/./cypress/flows/configurations/salesEnquiryFlow.ts:10:0)\n    at Context.eval (webpack://newage-automation/./cypress/e2e/configurations/salesEnquiryConfig.cy.ts:25:0)",
+                "diff": null
+              },
+              "uuid": "86904f42-5d1c-4f11-a7a0-ac1c9ce4212b",
+              "parentUUID": "3ccc6c1c-10b4-4ab4-a349-66e0d9aa8e82",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "86904f42-5d1c-4f11-a7a0-ac1c9ce4212b"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 17469,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "7b0ac8f8-d555-4246-85f4-f246a3d640a3",
+      "title": "",
+      "fullFile": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "file": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c271f1ba-cce2-4013-bd22-1e2a9f5f941b",
+          "title": "Create a new sales enquiry with approval flow",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should create a new sales enquiry",
+              "fullTitle": "Create a new sales enquiry with approval flow should create a new sales enquiry",
+              "timedOut": null,
+              "duration": 18770,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\nlet sampleData = {\n    header: 'Enquiry List',\n    backToEnquiryListHeader: 'Back To Enquiry List',\n    backtoSalesEnquiryHeader: 'Back To Sales Enquiry',\n    createEnquiryButton: 'Create Enquiry',\n    customerName: '10001 TRADING E8 AL MAHA WARE HOUSE -',\n    origin: 'DUBAI',\n    destination: 'CHENNAI',\n    tosId: \"CARRIAGE PAID\",\n    commodityDescription: 'Testing',\n    noOfPiece: '20',\n    length: '10',\n    width: '10',\n    height: '10',\n    grossWeightPerPiece: '10',\n    move: 'air',\n    from: 'AACHEN',\n    to: 'AABENRAA',\n    carrierVessel: 'ABRAO COCHIN',\n    flightNumber: 'ABRAO001',\n    status: 'Planned',\n    addRouteButton: 'Add Routing',\n    addRoutesButton: 'Add Routings',\n    valueAddedAccordion: \"Value Added Services\",\n    createQuote: 'Create Quote'\n};\nsalesEnquiryFlow.createSalesEnquiry(sampleData);\ncy.get(salesEnquiryPage.cssCantains({ tag: 'div', attribute: 'class', value: 'mat-header' }))\n    .scrollIntoView()\n    .invoke('text')\n    .then((enquiryText) => {\n    const trimmed = enquiryText.trim();\n    const [key, value] = trimmed.split(':');\n    sampleData[(0,_support_utils__WEBPACK_IMPORTED_MODULE_3__.toCamelCase)(key)] = value;\n    cy.readFile(path).then((array) => {\n        array.push(sampleData);\n        cy.writeFile(path, array);\n    });\n});\ncy.get(salesEnquiryPage.cssCantains({ tag: 'a span', attribute: 'class', value: 'mat-button-wrapper' }));",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `//h2[normalize-space()=\"Enquiry List\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `//h2[normalize-space()=\"Enquiry List\"]`, but never found it.\n    at SalesEnquiryPage.salesEnquiryListHeader (webpack://newage-automation/./cypress/pages/sales/salesEnquiryPage.ts:18:57)\n    at Context.eval (webpack://newage-automation/./cypress/flows/sales/salesEnquiryFlow.ts:15:0)",
+                "diff": null
+              },
+              "uuid": "11561d8b-bb45-4311-bf69-56391461211a",
+              "parentUUID": "c271f1ba-cce2-4013-bd22-1e2a9f5f941b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "should create a Quotation",
+              "fullTitle": "Create a new sales enquiry with approval flow should create a Quotation",
+              "timedOut": null,
+              "duration": 15333,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl + '/sales-enquiry').wait(2000);\ncy.readFile(path).then((array) => {\n    let curr = array[array.length - 1];\n    cy.readFile(autoApproveConfig).then((obj) => {\n        let testData = {\n            curr,\n            statusLabel: 'Status',\n            header: 'Enquiry List',\n            currentStatus: 'Active',\n            createQuoteButton: 'Create Quote',\n            sendForApprovalButton: 'Send For Approval',\n            quoteCurrencyLabel: 'Quote Currency',\n            addCharge: {\n                chargeNameValue: 'ACI FILLING CHARGE',\n                unitValue: 'MIN',\n                sellPerUnit: '20',\n                costCurrencyValue: 'ADP',\n                roeField: '20',\n                costPerUnitField: '20',\n                vendorValue: '004 SRL',\n            },\n            autoApprove: obj.autoApprove,\n            approveValue: 'Approve',\n        };\n        salesEnquiryFlow.createQuote(testData);\n    });\n});",
+              "err": {
+                "message": "CypressError: `cy.contains()` can only accept a string, number or regular expression.\n\nhttps://on.cypress.io/contains",
+                "estack": "CypressError: `cy.contains()` can only accept a string, number or regular expression.\n\nhttps://on.cypress.io/contains\n    at $Command.contains (https://prod-qa.newage-nxt.com/__cypress/runner/cypress_runner.js:132346:68)\n    at cyFn (https://prod-qa.newage-nxt.com/__cypress/runner/cypress_runner.js:138512:19)\nFrom Your Spec Code:\n    at SalesEnquiryPage.clickchargeValue (webpack://newage-automation/./cypress/pages/sales/salesEnquiryPage.ts:156:103)\n    at SalesEnquiryFlow.createQuote (webpack://newage-automation/./cypress/flows/sales/salesEnquiryFlow.ts:88:0)\n    at Context.eval (webpack://newage-automation/./cypress/e2e/sales/salesEnquiry.cy.ts:96:0)",
+                "diff": null
+              },
+              "uuid": "792f87da-f863-4e04-a633-74b5b1377cd8",
+              "parentUUID": "c271f1ba-cce2-4013-bd22-1e2a9f5f941b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "should create a Shipment",
+              "fullTitle": "Create a new sales enquiry with approval flow should create a Shipment",
+              "timedOut": null,
+              "duration": 20487,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl + '/sales-enquiry').wait(2000);\nlet shipmentData = {\n    createShipment: 'Create Shipment',\n    partyTab: 'Party',\n    destinationAgentAccord: 'Destination Agent',\n    agentNameValue: '#09DITORDINI PIERO   C. SAS',\n    cargoDetailsTab: 'Cargo Details',\n    PackAndDimAccord: 'Pack & Dimension Information',\n    externalPackField: 'BAG(S)',\n    externalPackValue: 'BAG(S)',\n    shipmentStatusValue: 'Booked',\n    eventPopupHeader: 'Events',\n    eventNameValue: 'ARRIVED'\n};\nsalesEnquiryFlow.createShipment(shipmentData);",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `//span[normalize-space()=\"Create Shipment\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 5000ms: Expected to find element: `//span[normalize-space()=\"Create Shipment\"]`, but never found it.\n    at SalesEnquiryPage.createShipmentButtonInList (webpack://newage-automation/./cypress/pages/sales/salesEnquiryPage.ts:209:0)\n    at SalesEnquiryFlow.createShipment (webpack://newage-automation/./cypress/flows/sales/salesEnquiryFlow.ts:115:0)\n    at Context.eval (webpack://newage-automation/./cypress/e2e/sales/salesEnquiry.cy.ts:115:0)",
+                "diff": null
+              },
+              "uuid": "fd64606d-bc87-4859-b0d2-5fe4d3c969a4",
+              "parentUUID": "c271f1ba-cce2-4013-bd22-1e2a9f5f941b",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "11561d8b-bb45-4311-bf69-56391461211a",
+            "792f87da-f863-4e04-a633-74b5b1377cd8",
+            "fd64606d-bc87-4859-b0d2-5fe4d3c969a4"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 54590,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "1819399d-f0e7-4739-9f1b-9626cbf13682",
+      "title": "",
+      "fullFile": "cypress\\e2e\\authentication\\authentication.cy.ts",
+      "file": "cypress\\e2e\\authentication\\authentication.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "8fdf3e14-9885-46e4-9964-3e64838baba0",
+          "title": "Authentication Flow",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should login successfully with valid credentials",
+              "fullTitle": "Authentication Flow should login successfully with valid credentials",
+              "timedOut": null,
+              "duration": 7684,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visitPage();\ncy.login(credentials);",
+              "err": {},
+              "uuid": "be1c2750-0e59-4731-9e0f-7796dc92cb6d",
+              "parentUUID": "8fdf3e14-9885-46e4-9964-3e64838baba0",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "be1c2750-0e59-4731-9e0f-7796dc92cb6d"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 7684,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "c5847b19-f125-49d3-bf2d-6c16769a1a23",
+      "title": "",
+      "fullFile": "cypress\\e2e\\configurations\\autoApproveConfig.cy.ts",
+      "file": "cypress\\e2e\\configurations\\autoApproveConfig.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "a627939f-4173-4586-b45c-38adce7687fe",
+          "title": "Get all Auto Approve field configurations from the API.",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should get the all sales enquiry fields config from the API",
+              "fullTitle": "Get all Auto Approve field configurations from the API. should get the all sales enquiry fields config from the API",
+              "timedOut": null,
+              "duration": 14358,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\ncommonFlow.searchAndPickOption({ searchValue: \"Config\", value: \"Configuration\" });\nautoApproveFlow.getAutoApproveConfigs({ config: \"Auto Approval Of Quotation\", branchName: \"JEBEL ALI\" });\ncy.logOut();",
+              "err": {},
+              "uuid": "51f352f8-89c5-4484-a5eb-13f33c94343a",
+              "parentUUID": "a627939f-4173-4586-b45c-38adce7687fe",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "51f352f8-89c5-4484-a5eb-13f33c94343a"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 14358,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "cee57c40-fe64-4ccf-9705-6a592cbb2267",
+      "title": "",
+      "fullFile": "cypress\\e2e\\configurations\\salesEnquiryConfig.cy.ts",
+      "file": "cypress\\e2e\\configurations\\salesEnquiryConfig.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "0d3619b7-3715-47b9-9b15-0a6de978ee7a",
+          "title": "Get all Sales Enquiry field configurations from the API.",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should get the all sales enquiry fields config from the API",
+              "fullTitle": "Get all Sales Enquiry field configurations from the API. should get the all sales enquiry fields config from the API",
+              "timedOut": null,
+              "duration": 14678,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\ncommonFlow.searchAndPickOption({ searchValue: \"Config\", value: \"Configuration\" });\nsalesEnquiryFlow.getSalesEnquiryConfigs({ module: \"Sales\", category: \"Enquiry\" });",
+              "err": {},
+              "uuid": "3e0d7341-4cda-4353-a673-c83510f271ba",
+              "parentUUID": "0d3619b7-3715-47b9-9b15-0a6de978ee7a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "3e0d7341-4cda-4353-a673-c83510f271ba"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 14678,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "a0c7f402-57ee-4322-bda6-c1fa994ac52a",
+      "title": "",
+      "fullFile": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "file": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "43727a40-bef0-4542-a97e-9dbb9741f3d2",
+          "title": "Create a new sales enquiry with approval flow",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should create a new sales enquiry",
+              "fullTitle": "Create a new sales enquiry with approval flow should create a new sales enquiry",
+              "timedOut": null,
+              "duration": 39049,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\nlet sampleData = {\n    header: 'Enquiry List',\n    backToEnquiryListHeader: 'Back To Enquiry List',\n    backtoSalesEnquiryHeader: 'Back To Sales Enquiry',\n    createEnquiryButton: 'Create Enquiry',\n    customerName: '10001 TRADING E8 AL MAHA WARE HOUSE -',\n    origin: 'DUBAI',\n    destination: 'CHENNAI',\n    tosId: \"CARRIAGE PAID\",\n    commodityDescription: 'Testing',\n    noOfPiece: '20',\n    length: '10',\n    width: '10',\n    height: '10',\n    grossWeightPerPiece: '10',\n    move: 'air',\n    from: 'AACHEN',\n    to: 'AABENRAA',\n    carrierVessel: 'ABRAO COCHIN',\n    flightNumber: 'ABRAO001',\n    status: 'Planned',\n    addRouteButton: 'Add Routing',\n    addRoutesButton: 'Add Routings',\n    valueAddedAccordion: \"Value Added Services\",\n    createQuote: 'Create Quote'\n};\nsalesEnquiryFlow.createSalesEnquiry(sampleData);\ncy.get(salesEnquiryPage.cssCantains({ tag: 'div', attribute: 'class', value: 'mat-header' }))\n    .scrollIntoView()\n    .invoke('text')\n    .then((enquiryText) => {\n    const trimmed = enquiryText.trim();\n    const [key, value] = trimmed.split(':');\n    sampleData[(0,_support_utils__WEBPACK_IMPORTED_MODULE_3__.toCamelCase)(key)] = value;\n    cy.readFile(path).then((array) => {\n        array.push(sampleData);\n        cy.writeFile(path, array);\n    });\n});\ncy.get(salesEnquiryPage.cssCantains({ tag: 'a span', attribute: 'class', value: 'mat-button-wrapper' }));",
+              "err": {},
+              "uuid": "97ed81ed-4989-4955-a1ed-db767b92f8bf",
+              "parentUUID": "43727a40-bef0-4542-a97e-9dbb9741f3d2",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "should create a Quotation",
+              "fullTitle": "Create a new sales enquiry with approval flow should create a Quotation",
+              "timedOut": null,
+              "duration": 48787,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl + '/sales-enquiry').wait(2000);\ncy.readFile(path).then((array) => {\n    let curr = array[array.length - 1];\n    cy.readFile(autoApproveConfig).then((obj) => {\n        let testData = {\n            curr,\n            statusLabel: 'Status',\n            header: 'Enquiry List',\n            currentStatus: 'Active',\n            createQuoteButton: 'Create Quote',\n            sendForApprovalButton: 'Send For Approval',\n            quoteCurrencyLabel: 'Quote Currency',\n            addCharge: {\n                chargeNameValue: 'ACI FILLING CHARGE',\n                unitValue: 'MIN',\n                sellPerUnit: '20',\n                costCurrencyValue: 'ADP',\n                roeField: '20',\n                costPerUnitField: '20',\n                vendorValue: '004 SRL',\n            },\n            autoApprove: obj.autoApprove,\n            currStatus: obj.autoApprove ? 'Approved' : 'WaitingForApproval',\n            approveValue: 'Approve',\n            quotationLabel: 'Spot Quote Pending For Internal Approval',\n            enquiryNoSearch: 'Enquiry No',\n            approvedStatus: 'Approved'\n        };\n        salesEnquiryFlow.createQuote(testData);\n    });\n});",
+              "err": {},
+              "uuid": "3a45a5bb-ffe2-433c-a164-4c36525b594b",
+              "parentUUID": "43727a40-bef0-4542-a97e-9dbb9741f3d2",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "should create a Shipment",
+              "fullTitle": "Create a new sales enquiry with approval flow should create a Shipment",
+              "timedOut": null,
+              "duration": 56543,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl + '/sales-enquiry').wait(2000);\nlet shipmentData = {\n    createShipment: 'Create Shipment',\n    partyTab: 'Party',\n    destinationAgentAccord: 'Destination Agent',\n    agentNameValue: '#09DITORDINI PIERO   C. SAS',\n    cargoDetailsTab: 'Cargo Details',\n    PackAndDimAccord: 'Pack & Dimension Information',\n    externalPackField: 'BAG(S)',\n    externalPackValue: 'BAG(S)',\n    shipmentStatusValue: 'Booked',\n    eventPopupHeader: 'Events',\n    eventNameValue: 'Cargo Received'\n};\nsalesEnquiryFlow.createShipment(shipmentData);",
+              "err": {},
+              "uuid": "741a1aa4-8b50-41e6-9158-053dd45c8d08",
+              "parentUUID": "43727a40-bef0-4542-a97e-9dbb9741f3d2",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "97ed81ed-4989-4955-a1ed-db767b92f8bf",
+            "3a45a5bb-ffe2-433c-a164-4c36525b594b",
+            "741a1aa4-8b50-41e6-9158-053dd45c8d08"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 144379,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "46eaa2ce-fcbf-48ca-9a10-c06d525696ab",
+      "title": "",
+      "fullFile": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "file": "cypress\\e2e\\sales\\salesEnquiry.cy.ts",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "a88d687f-fc94-47fe-b55c-856c6840e8d1",
+          "title": "Sales Enquiry",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "should create a new sales enquiry",
+              "fullTitle": "Sales Enquiry should create a new sales enquiry",
+              "timedOut": null,
+              "duration": 29122,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(Cypress.env('url').baseUrl);\nlet sampleData = {\n    header: 'Enquiry List',\n    backToEnquiryListHeader: 'Back To Enquiry List',\n    createEnquiryButton: 'Create Enquiry',\n    customerName: '10001 TRADING E8 AL MAHA WARE HOUSE -',\n    origin: 'DXB',\n    destination: 'CHENNAI',\n    tosId: \"CARRIAGE PAID\",\n    commodityDescription: 'Testing',\n    noOfPiece: '20',\n    length: '10',\n    width: '10',\n    height: '10',\n    grossWeightPerPiece: '10',\n    move: 'air',\n    from: 'AACHEN',\n    to: 'AABENRAA',\n    carrierVessel: 'ABRAO COCHIN',\n    flightNumber: 'ABRAO001',\n    status: 'Planned',\n    addRouteButton: 'Add Routing',\n    addRoutesButton: 'Add Routings',\n    valueAddedAccordion: \"Value Added Services\",\n    createQuote: 'Create Quote',\n};\nsalesEnquiryFlow.createSalesEnquiry(sampleData);",
+              "err": {},
+              "uuid": "c900bea7-1797-4e5e-b9e9-c6b4dd601e41",
+              "parentUUID": "a88d687f-fc94-47fe-b55c-856c6840e8d1",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "c900bea7-1797-4e5e-b9e9-c6b4dd601e41"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 29122,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "id": "default",
+        "reportDir": "cypress/reports/mochawesome",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}

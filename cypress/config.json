@@ -1,0 +1,24 @@
+{
+    "custodianRole": {
+        "dev": {
+            "baseUrl": "http://13.126.213.18:4000/login"
+        },
+        "uat": {
+            "baseUrl": ""
+        },
+        "pre_prod": {
+            "baseUrl": ""
+        }
+    },
+    "credentials": {
+        "custodian": {
+            "username": "emp2@yopmail.com",
+            "password": "Password@123"
+        },
+        "reviewer": {
+            "username": "emial",
+            "password": "Password@123"
+        }
+ 
+    }
+}

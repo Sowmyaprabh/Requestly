@@ -1,0 +1,20 @@
+{
+  "testFile": {
+    "name": "sample.pdf",
+    "path": "cypress/fixtures/sample.pdf",
+    "type": "application/pdf",
+    "size": 1024
+  },
+  "imageFile": {
+    "name": "test-image.png",
+    "path": "cypress/fixtures/test-image.png",
+    "type": "image/png",
+    "size": 2048
+  },
+  "documentFile": {
+    "name": "document.docx",
+    "path": "cypress/fixtures/document.docx",
+    "type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "size": 3072
+  }
+} 

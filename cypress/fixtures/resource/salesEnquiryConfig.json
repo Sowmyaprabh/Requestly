@@ -1,0 +1,138 @@
+{
+  "config": {
+    "customerSalesmanViewInEnquiry": {
+      "mandatery": true
+    },
+    "commodity": {
+      "mandatery": true
+    },
+    "cargoReadyDate": {
+      "mandatery": true
+    },
+    "agentFlowInEnquiry": {
+      "mandatery": true
+    },
+    "pickUpDeliveryCreation": {
+      "mandatery": false
+    },
+    "enquiryListBasedOnLogginUser": {
+      "mandatery": true
+    },
+    "tariffChargesEditable": {
+      "mandatery": true
+    }
+  },
+  "nonConfig": {
+    "customerName": {
+      "mandate": true
+    },
+    "enquiryReceivedDate": {
+      "mandate": true
+    },
+    "productCode": {
+      "mandate": true
+    },
+    "origin": {
+      "mandate": true
+    },
+    "pickup": {
+      "mandate": false
+    },
+    "transitDays": {
+      "mandate": false
+    },
+    "customerRefNumber": {
+      "mandate": false
+    },
+    "destination": {
+      "mandate": true
+    },
+    "delivery": {
+      "mandate": false
+    },
+    "termsOfShipment": {
+      "mandate": true
+    },
+    "hazardousCargo": {
+      "mandate": false
+    },
+    "nonStackables": {
+      "mandate": false
+    },
+    "cargoReadyDate": {
+      "mandate": true
+    },
+    "expectedDeliveryDate": {
+      "mandate": false
+    },
+    "commodityDescription": {
+      "mandate": true
+    },
+    "noOfPieces": {
+      "mandate": true
+    },
+    "length": {
+      "mandate": true
+    },
+    "width": {
+      "mandate": true
+    },
+    "height": {
+      "mandate": true
+    },
+    "volumeWeight": {
+      "mandate": true
+    },
+    "grossWeight": {
+      "mandate": true
+    },
+    "grossWeightKG": {
+      "mandate": true
+    },
+    "quotePreparedBy": {
+      "mandate": false
+    },
+    "salesCoordinator": {
+      "mandate": false
+    },
+    "customerService": {
+      "mandate": false
+    },
+    "scheduleFlightNumber": {
+      "mandate": false
+    },
+    "scheduleCarrier": {
+      "mandate": false
+    },
+    "etdDate": {
+      "mandate": false
+    },
+    "etaDate": {
+      "mandate": false
+    },
+    "move": {
+      "mandate": true
+    },
+    "from": {
+      "mandate": true
+    },
+    "to": {
+      "mandate": true
+    },
+    "ETD": {
+      "mandate": true
+    },
+    "ETA": {
+      "mandate": true
+    },
+    "carrierVessel": {
+      "mandate": true
+    },
+    "flightVoyageNumber": {
+      "mandate": true
+    },
+    "status": {
+      "mandate": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+      "target": "ES6",
+      "lib": ["ES6", "DOM"],
+      "types": ["cypress", "node", "cypress-xpath"],
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "moduleResolution": "node",
+      "module": "ESNext",
+      "strict": true
+    },
+    "include": ["cypress/**/*.ts"]
+  }
+  
