@@ -9,8 +9,12 @@ export class CustReviewerPage{
         cy.pathSelector(reqPathSelector.viewProject).click();
     }
 
-    selectSearch(text: any) {
-        cy.pathSelector(reqPathSelector.search).click().type(text);
+    // selectSearch(text: any) {
+    // cy.pathSelector(reqPathSelector.search).click().type(text);
+    // }
+    selectRequested(){
+        cy.pathSelector(reqPathSelector.requestFilter).click();
+
     }
 
     selectRowSelection() {
@@ -44,6 +48,12 @@ export class CustReviewerPage{
     selectConfirmationQuery() {
         cy.pathSelector(reqPathSelector.confirmButton).click();
     }
+    selectSubmitted(){
+        cy.pathSelector(reqPathSelector.submittedFilter).click();
+    }
+    selectPartialSubmitted(){
+        cy.pathSelector(reqPathSelector.partialsubFilter)
+    }
 
     selectQuery() {
         cy.pathSelector(reqPathSelector.query).click();
@@ -71,10 +81,17 @@ export class CustReviewerPage{
 
     selectReject(){
         cy.pathSelector(reqPathSelector.reject).click();
+
+    }
+    selectConfirmationReject(){
+        cy.pathSelector(reqPathSelector.confirmButton).click();
     }
 
     selectPartialReject(){
         cy.pathSelector(reqPathSelector.partialReject).click();
+    }
+    selectConfirmationPartialReject(){
+        cy.pathSelector(reqPathSelector.confirmButtonForPartialReject).click();
     }
 }
    

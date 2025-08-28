@@ -10,7 +10,7 @@ export class  CustReviewer {
       //flow1 for custodian
       this.custodian.selectCypressCard();
       this.custodian.selectViewProject();
-      this.custodian.selectSearch(text1);
+      this.custodian.selectRequested();
       this.custodian.selectRowSelection();
       this.custodian.selectAttachment();
       this.custodian.selectDescription(description);
@@ -25,10 +25,10 @@ export class  CustReviewer {
       this.custodian.selectMoveToSubmit();
       this.custodian.selectConfirmationSubmit();
       // flow2 for custodian
-      this.custodian.selectSearch(text2);
+      this.custodian.selectRequested();
       this.custodian.selectRowSelection();
       this.custodian.selectAttachment();
-      this.custodian.selectDescription("");
+      this.custodian.selectDescription(description);
       this.custodian.selectChooseFile();
       this.custodian.selectSaveButton();
       this.custodian.selectMessageQuery(message);
@@ -38,13 +38,17 @@ export class  CustReviewer {
       //flow 1 for reviewer
       this.custodian.selectCypressCard();
       this.custodian.selectViewProject();
-      this.custodian.selectSearch(text1);
+      this.custodian.selectSubmitted;
       this.custodian.selectRowSelection();
+      this.custodian.selectMoreToView();
       this.custodian.selectReject();
+      this.custodian.selectConfirmationReject();
       //flow2 for reviewer
-      this.custodian.selectSearch(text2);
+      this.custodian.selectPartialSubmitted();
       this.custodian.selectRowSelection();
+      this.custodian.selectMoreToView();
       this.custodian.selectPartialReject();
+      this.custodian.selectConfirmationPartialReject();
 
     });
   }

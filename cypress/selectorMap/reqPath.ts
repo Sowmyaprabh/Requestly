@@ -15,11 +15,11 @@ export const reqPathSelector = {
         path: '//p[normalize-space()= "Query"]',
         type: 'xpath'
     },
-    partialsub:{
+    partialsubFilter:{
         path: '//p[normalize-space()= "Parital Sub"]',
         type: 'xpath'
     },
-    submitted:{
+    submittedFilter:{
         path: '//p[normalize-space()= "Submitted"]',
         type: 'xpath'
     },
@@ -51,8 +51,13 @@ export const reqPathSelector = {
         path: '//li[normalize-space()="Move to Submit"]',
         type: 'xpath'
     },
+    confirmButtonForPartialReject:{
+        path: '(//button[@type="button"])[6]' ,
+        type: 'xpath'
+
+    },
     confirmButton:{
-        path: '(//button[@type= "button"])[4]' ,
+        path: '(//button[@type="button"])[4]',
         type: 'xpath'
     },
     movetoPartialsubmit:{
