@@ -9,10 +9,29 @@ describe('CustReviewer - Requirement Flows', () => {
   const envName = Cypress.env('env') || 'dev';
   const baseUrl = Cypress.env('custodianRole')[envName].baseUrl;
   const credentials = Cypress.env('credentials');
+ // ...existing code...
+beforeEach(() => {
+  cy.session(
+    'CustodianReviewerSession',
+    () => {
+      cy.visit(baseUrl); // <-- FIXED: use baseUrl variable
 
-  beforeEach(() => {
-    cy.fixture('resource/testData').as('custReviewerData');
-  });
+      cy.login(credentials);
+
+      cy.url().should('not.include', '/login');
+      cy.get('body').should('not.contain', 'login');
+    },
+    {
+      validate() {
+        cy.url().should('not.include', '/login');
+        cy.get('body').should('not.contain', 'login'); 
+      },
+      cacheAcrossSpecs: true
+    }
+  );
+  cy.visit(`${baseUrl}/projects`);
+  cy.fixture('testdata.json').as('custReviewerData');
+});
 
   it('should execute the complete Custodian flow', function () {
     cy.session('Custodian Session', () => {

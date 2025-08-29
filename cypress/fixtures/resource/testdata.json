@@ -1,0 +1,12 @@
+{   "credentials": {
+        "custodian": {
+            "username": "thurs@yopmail.com",
+            "password": "Password@123"
+        },
+        "reviewer": {
+            "username": "fri1@yopmail.com",
+            "password": "Password@123"
+        }
+ 
+    }
+}
